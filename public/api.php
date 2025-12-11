@@ -1,0 +1,2 @@
+<?php
+// API entrypoint opcional
